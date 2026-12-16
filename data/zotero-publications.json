@@ -7,6 +7,110 @@
   },
   "publications": [
     {
+      "key": "DXKGZ9IN",
+      "version": 201,
+      "item_type": "journalArticle",
+      "title": "A forward-looking high pathogenicity avian influenza monthly risk model for counties in the conterminous United States",
+      "creators": [
+        {
+          "creator_type": "author",
+          "first_name": "Joshua M.",
+          "last_name": "Blackstock",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Will H.",
+          "last_name": "Maberry",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Amanda J.",
+          "last_name": "Ashworth",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Phillip R.",
+          "last_name": "Owens",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Jianzhong",
+          "last_name": "Su",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Kaitlin M.",
+          "last_name": "McDonald",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Amy R.",
+          "last_name": "Hudson",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "John M.",
+          "last_name": "Humphreys",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "H. Edwin",
+          "last_name": "Winzeler",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Jackson D.",
+          "last_name": "Cothren",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Joseph L.",
+          "last_name": "Purswell",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Andrew",
+          "last_name": "Farnsworth",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Adriaan M.",
+          "last_name": "Dokter",
+          "name": null
+        }
+      ],
+      "creator_display": "Joshua M. Blackstock, Will H. Maberry, Amanda J. Ashworth, Phillip R. Owens, Jianzhong Su, Kaitlin M. McDonald, Amy R. Hudson, John M. Humphreys, H. Edwin Winzeler, Jackson D. Cothren, Joseph L. Purswell, Andrew Farnsworth, Adriaan M. Dokter",
+      "date": "2026-12-06",
+      "year": 2026,
+      "publication_title": "Scientific Reports",
+      "journal_abbreviation": "Sci Rep",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": "Nature Publishing Group",
+      "place": null,
+      "doi": "10.1038/s41598-026-83432-3",
+      "url": "https://www.nature.com/articles/s41598-026-83432-3",
+      "abstract": "Highly pathogenic avian influenza (HPAI) has caused widespread disruptions to US poultry industries and avian wildlife. However, there are limited HPAI risk prediction tools available for the conterminous United States (CONUS). We developed a rolling HPAI risk forecast prediction per county per month across the full CONUS with emphasis on model recall performance (i.e. correctly classifying positive cases) while allowing increased false positives. We present two gradient booster machine learning ensemble models: 1, classification per month per county for positive (detected) or negative (non-detected) HPAI occurrence from February 2022 through 2024; and 2, a forward-looking avian influenza risk model (FLAIR) providing low-, medium-, and high-risk classifications one month ahead per county per month from June 2023 through January-2025. FLAIR balanced accuracy and recall was 0.71 and 0.66, respectively, although performance varied across regions and seasons. Greatest balanced accuracies were observed in Midwest and West regions with greatest HPAI occurrence. Classification model and FLAIR model feature importance generally corroborated prior HPAI environmental drivers showing land use-land cover and temperature-moisture feature categories important for predictions. FLAIR provides proof-of-concept and a baseline model in HPAI forecasting capacity for decision support towards proactive HPAI risk management in US poultry and non-wild bird management.",
+      "tags": [
+        "/unread"
+      ],
+      "zotero_url": "https://www.zotero.org/groups/geoepi_publications/items/DXKGZ9IN",
+      "formatted_reference": "<div class=\"csl-bib-body\" style=\"line-height: 2; padding-left: 1em; text-indent:-1em;\">\n  <div class=\"csl-entry\">Blackstock, J. M., Maberry, W. H., Ashworth, A. J., Owens, P. R., Su, J., McDonald, K. M., Hudson, A. R., Humphreys, J. M., Winzeler, H. E., Cothren, J. D., Purswell, J. L., Farnsworth, A., &amp; Dokter, A. M. (2026). A forward-looking high pathogenicity avian influenza monthly risk model for counties in the conterminous United States. <i>Scientific Reports</i>. <a href=\"https://doi.org/10.1038/s41598-026-83432-3\">https://doi.org/10.1038/s41598-026-83432-3</a></div>\n</div>"
+    },
+    {
       "key": "AWWXUYR6",
       "version": 2,
       "item_type": "journalArticle",
@@ -79,6 +183,68 @@
       ],
       "zotero_url": "https://www.zotero.org/groups/geoepi_publications/items/AWWXUYR6",
       "formatted_reference": "<div class=\"csl-bib-body\" style=\"line-height: 2; padding-left: 1em; text-indent:-1em;\">\n  <div class=\"csl-entry\">Chuong, V. D., Schambow, R. A., Hsu, C.-H., Diep, N. T., Minh, P. Q., Tien, H. M., Humphreys, J. M., &amp; Perez, A. M. (2026). A spatiotemporal analysis of the spread of African swine fever in Vietnam in 2019. <i>Frontiers in Veterinary Science</i>, <i>13</i>. <a href=\"https://doi.org/10.3389/fvets.2026.1858865\">https://doi.org/10.3389/fvets.2026.1858865</a></div>\n</div>"
+    },
+    {
+      "key": "NQX7INKE",
+      "version": 205,
+      "item_type": "journalArticle",
+      "title": "Designing disease control zones: foot-and-mouth disease in Sri Lanka",
+      "creators": [
+        {
+          "creator_type": "author",
+          "first_name": "Umanga",
+          "last_name": "Gunasekera",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Sumathy",
+          "last_name": "Puvanendiran",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Pradeep L.",
+          "last_name": "Kumarawadu",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Jonathan",
+          "last_name": "Arzt",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Andres M.",
+          "last_name": "Perez",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "John M.",
+          "last_name": "Humphreys",
+          "name": null
+        }
+      ],
+      "creator_display": "Umanga Gunasekera, Sumathy Puvanendiran, Pradeep L. Kumarawadu, Jonathan Arzt, Andres M. Perez, John M. Humphreys",
+      "date": "2026-12-15",
+      "year": 2026,
+      "publication_title": "Frontiers in Veterinary Science",
+      "journal_abbreviation": "Front. Vet. Sci.",
+      "volume": "13",
+      "issue": null,
+      "pages": null,
+      "publisher": "Frontiers",
+      "place": null,
+      "doi": "10.3389/fvets.2026.2054251",
+      "url": "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2026.2054251/full",
+      "abstract": "Foot-and-mouth disease (FMD) is a highly contagious transboundary animal disease that requires strategic control measures implemented at a national scale. Zoning, which involves dividing a country based on differing levels of FMD risk, plays a crucial role in disease control. FMD is endemic to Sri Lanka. For the first time, using a combination of strengths, weaknesses, opportunities, and threats (SWOT) analysis, expert opinions, outbreak trend investigations, and spatial-temporal Bayesian modeling, we propose distinct FMD risk zones across the country. The results indicated high-risk zones in the North, Eastern, North-Central, and Western provinces. Possible control zoning boundaries to demarcate these areas were identified in focus group discussions conducted with veterinarians. Our findings offer a practical framework for Sri Lanka to control FMD and could also serve as a model for other FMD-endemic countries aiming to implement a risk-based control strategy for more effective disease management.",
+      "tags": [
+        "/unread"
+      ],
+      "zotero_url": "https://www.zotero.org/groups/geoepi_publications/items/NQX7INKE",
+      "formatted_reference": "<div class=\"csl-bib-body\" style=\"line-height: 2; padding-left: 1em; text-indent:-1em;\">\n  <div class=\"csl-entry\">Gunasekera, U., Puvanendiran, S., Kumarawadu, P. L., Arzt, J., Perez, A. M., &amp; Humphreys, J. M. (2026). Designing disease control zones: foot-and-mouth disease in Sri Lanka. <i>Frontiers in Veterinary Science</i>, <i>13</i>. <a href=\"https://doi.org/10.3389/fvets.2026.2054251\">https://doi.org/10.3389/fvets.2026.2054251</a></div>\n</div>"
     },
     {
       "key": "WXFTHH9U",

@@ -14,6 +14,21 @@ GeoEpi publications are synchronized from the group's <a href="https://www.zoter
 ## 2026
 
 <article class="geoepi-publication">
+<h3>A forward-looking high pathogenicity avian influenza monthly risk model for counties in the conterminous United States</h3>
+<p class="geoepi-publication-creators">Joshua M. Blackstock, Will H. Maberry, Amanda J. Ashworth, Phillip R. Owens, Jianzhong Su, Kaitlin M. McDonald, Amy R. Hudson, John M. Humphreys, H. Edwin Winzeler, Jackson D. Cothren, Joseph L. Purswell, Andrew Farnsworth, Adriaan M. Dokter</p>
+<p class="geoepi-publication-context">Scientific Reports · 2026</p>
+<div class="geoepi-publication-reference"><div class="csl-bib-body" style="line-height: 2; padding-left: 1em; text-indent:-1em;">
+  <div class="csl-entry">Blackstock, J. M., Maberry, W. H., Ashworth, A. J., Owens, P. R., Su, J., McDonald, K. M., Hudson, A. R., Humphreys, J. M., Winzeler, H. E., Cothren, J. D., Purswell, J. L., Farnsworth, A., &amp; Dokter, A. M. (2026). A forward-looking high pathogenicity avian influenza monthly risk model for counties in the conterminous United States. <i>Scientific Reports</i>. <a href="https://doi.org/10.1038/s41598-026-83432-3">https://doi.org/10.1038/s41598-026-83432-3</a></div>
+</div></div>
+<p class="geoepi-publication-links"><a href="https://doi.org/10.1038/s41598-026-83432-3">DOI</a> · <a href="https://www.nature.com/articles/s41598-026-83432-3">Publication link</a> · <a href="https://www.zotero.org/groups/geoepi_publications/items/DXKGZ9IN">Zotero item</a></p>
+
+<details class="geoepi-publication-abstract">
+<summary>Abstract</summary>
+<p>Highly pathogenic avian influenza (HPAI) has caused widespread disruptions to US poultry industries and avian wildlife. However, there are limited HPAI risk prediction tools available for the conterminous United States (CONUS). We developed a rolling HPAI risk forecast prediction per county per month across the full CONUS with emphasis on model recall performance (i.e. correctly classifying positive cases) while allowing increased false positives. We present two gradient booster machine learning ensemble models: 1, classification per month per county for positive (detected) or negative (non-detected) HPAI occurrence from February 2022 through 2024; and 2, a forward-looking avian influenza risk model (FLAIR) providing low-, medium-, and high-risk classifications one month ahead per county per month from June 2023 through January-2025. FLAIR balanced accuracy and recall was 0.71 and 0.66, respectively, although performance varied across regions and seasons. Greatest balanced accuracies were observed in Midwest and West regions with greatest HPAI occurrence. Classification model and FLAIR model feature importance generally corroborated prior HPAI environmental drivers showing land use-land cover and temperature-moisture feature categories important for predictions. FLAIR provides proof-of-concept and a baseline model in HPAI forecasting capacity for decision support towards proactive HPAI risk management in US poultry and non-wild bird management.</p>
+</details>
+</article>
+
+<article class="geoepi-publication">
 <h3>A spatiotemporal analysis of the spread of African swine fever in Vietnam in 2019</h3>
 <p class="geoepi-publication-creators">Vo Dinh Chuong, Rachel A. Schambow, Chia-Hui Hsu, Nguyen Thi Diep, Phan Quang Minh, Hoang Manh Tien, John M. Humphreys, Andres M. Perez</p>
 <p class="geoepi-publication-context">Frontiers in Veterinary Science · 13 · 2026</p>
@@ -25,6 +40,21 @@ GeoEpi publications are synchronized from the group's <a href="https://www.zoter
 <details class="geoepi-publication-abstract">
 <summary>Abstract</summary>
 <p>IntroductionAfrican swine fever (ASF) was first detected in Vietnam in early February 2019 and spread rapidly nationwide. By December 2019, ASF had been reported in 8,509 of 11,055 communes (77%) across all 63 provinces and municipalities.MethodsDescriptive analyses were performed to summarize temporal and spatial patterns of ASF-affected communes (outbreaks). Outbreak data were aggregated weekly (week 1–48) based on onset date, and weekly counts, cumulative numbers, and proportions of affected communes were calculated. To quantify the early spread of ASF, we analyzed commune-level outbreak data from 2019. Temporal progression was assessed using linear and negative binomial regression models, whereas spatiotemporal clusters were identified using a space–time permutation model.ResultsThe linear regression analysis indicated an approximately 2.5 percentage-point weekly increase in the cumulative proportion of affected communes (R2 = 0.94) from 1 February to 14 July 2019. The negative binomial regression model estimated an approximately 7.6% weekly increase in affected commune counts (β = 0.073) from 1 February to 14 July 2019, corresponding to a doubling time of approximately 9.5 weeks. Consequently, more than half of the communes were affected within the first 24 weeks of the first detected case. A total of 18 statistically significant spatiotemporal clusters were identified. The earliest cluster was detected in the North, where the first outbreak was confirmed, and the most numerous clusters were in the Central region. Many cluster centers were located in areas of relatively high pig density, particularly in the Red River Delta and Mekong River Delta.ConclusionThese findings highlight the extensive geographic scale of ASF transmission in Vietnam in the first year of the epidemic. The rapid and extensive spread observed suggests that a stamping-out strategy, as typically implemented, may face substantial challenges under such epidemic conditions. Instead, the results emphasize the importance of impact-mitigation strategies and long-term management approaches, including enhanced biosecurity, farmer support, and measures to maintain a stable pork supply. These findings also provide relevant insights for countries facing similar endemic conditions or at risk of ASF introduction.</p>
+</details>
+</article>
+
+<article class="geoepi-publication">
+<h3>Designing disease control zones: foot-and-mouth disease in Sri Lanka</h3>
+<p class="geoepi-publication-creators">Umanga Gunasekera, Sumathy Puvanendiran, Pradeep L. Kumarawadu, Jonathan Arzt, Andres M. Perez, John M. Humphreys</p>
+<p class="geoepi-publication-context">Frontiers in Veterinary Science · 13 · 2026</p>
+<div class="geoepi-publication-reference"><div class="csl-bib-body" style="line-height: 2; padding-left: 1em; text-indent:-1em;">
+  <div class="csl-entry">Gunasekera, U., Puvanendiran, S., Kumarawadu, P. L., Arzt, J., Perez, A. M., &amp; Humphreys, J. M. (2026). Designing disease control zones: foot-and-mouth disease in Sri Lanka. <i>Frontiers in Veterinary Science</i>, <i>13</i>. <a href="https://doi.org/10.3389/fvets.2026.2054251">https://doi.org/10.3389/fvets.2026.2054251</a></div>
+</div></div>
+<p class="geoepi-publication-links"><a href="https://doi.org/10.3389/fvets.2026.2054251">DOI</a> · <a href="https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2026.2054251/full">Publication link</a> · <a href="https://www.zotero.org/groups/geoepi_publications/items/NQX7INKE">Zotero item</a></p>
+
+<details class="geoepi-publication-abstract">
+<summary>Abstract</summary>
+<p>Foot-and-mouth disease (FMD) is a highly contagious transboundary animal disease that requires strategic control measures implemented at a national scale. Zoning, which involves dividing a country based on differing levels of FMD risk, plays a crucial role in disease control. FMD is endemic to Sri Lanka. For the first time, using a combination of strengths, weaknesses, opportunities, and threats (SWOT) analysis, expert opinions, outbreak trend investigations, and spatial-temporal Bayesian modeling, we propose distinct FMD risk zones across the country. The results indicated high-risk zones in the North, Eastern, North-Central, and Western provinces. Possible control zoning boundaries to demarcate these areas were identified in focus group discussions conducted with veterinarians. Our findings offer a practical framework for Sri Lanka to control FMD and could also serve as a model for other FMD-endemic countries aiming to implement a risk-based control strategy for more effective disease management.</p>
 </details>
 </article>
 
