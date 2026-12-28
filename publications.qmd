@@ -119,6 +119,21 @@ GeoEpi publications are synchronized from the group's <a href="https://www.zoter
 </article>
 
 <article class="geoepi-publication">
+<h3>Spatial transmission dynamics of African Swine Fever in wild pigs: Sensitivity to epidemiological traits of different viral strains</h3>
+<p class="geoepi-publication-creators">Madison B. Berger, Ryan S. Miller, John M. Humphreys, Kim M. Pepin</p>
+<p class="geoepi-publication-context">Preventive Veterinary Medicine · 107115 · 2026</p>
+<div class="geoepi-publication-reference"><div class="csl-bib-body" style="line-height: 2; padding-left: 1em; text-indent:-1em;">
+  <div class="csl-entry">Berger, M. B., Miller, R. S., Humphreys, J. M., &amp; Pepin, K. M. (2026). Spatial transmission dynamics of African Swine Fever in wild pigs: Sensitivity to epidemiological traits of different viral strains. <i>Preventive Veterinary Medicine</i>, 107115. <a href="https://doi.org/10.1016/j.prevetmed.2026.107115">https://doi.org/10.1016/j.prevetmed.2026.107115</a></div>
+</div></div>
+<p class="geoepi-publication-links"><a href="https://doi.org/10.1016/j.prevetmed.2026.107115">DOI</a> · <a href="https://www.sciencedirect.com/science/article/pii/S016758772600334X">Publication link</a> · <a href="https://www.zotero.org/groups/geoepi_publications/items/LHRZZ2P5">Zotero item</a></p>
+
+<details class="geoepi-publication-abstract">
+<summary>Abstract</summary>
+<p>African Swine Fever virus (ASFv) is a rapidly expanding animal disease with impacts on global economy and food security. Since the first known case of ASFv in Kenya in 1921, the virus has undergone significant evolution resulting in the emergence of 25 distinct genotypes. These genotypes have a wide variety of epidemiological traits (e.g., incubation and infectious periods, mortality rate), leading to uncertainty about how a genotype or variant of a genotype might spread in a population. Understanding the impacts of different epidemiological traits on the spread of ASFv is important for developing effective surveillance systems and control strategies. We applied a spatial epidemiological model of ASFv transmission in wild pigs that was developed and evaluated previously using ecological data from wild pigs in the United States (U.S.). We evaluated the impacts of a realistic set of epidemiological traits including incubation period, infectious period, disease-induced mortality rate, and length of immunity on spatial transmission dynamics under different ecological conditions for the host population (i.e. host density), while fixing other parameters that have been explored previously. We analyze effects of these conditions on outbreak metrics using boosted regression models with response variables: peak incidence, rate of spatial spread, seroprevalence and area invaded after one year, and probability that an outbreak will occur. We found that the infectious period of living individuals is the most important predictor at all wild pig densities for peak incidence and the area affected at one year, followed closely by the incubation period of the virus. We discuss considerations for surveillance and control strategies for different genotypes of ASFv.</p>
+</details>
+</article>
+
+<article class="geoepi-publication">
 <h3>The evolving landscape of African swine fever: the game-changing impact of recombinant genotype I/II on Asia–Pacific control strategies</h3>
 <p class="geoepi-publication-creators">Jesper Chia-Hui Hsu, Rachel A. Schambow, Yu-Liang Huang, Vo Dinh Chuong, John M. Humphreys, Andres M. Perez</p>
 <p class="geoepi-publication-context">Frontiers in Veterinary Science · 13 · 2026</p>

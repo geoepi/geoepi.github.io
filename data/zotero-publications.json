@@ -471,6 +471,56 @@
       "formatted_reference": "<div class=\"csl-bib-body\" style=\"line-height: 2; padding-left: 1em; text-indent:-1em;\">\n  <div class=\"csl-entry\">Imanbayeva, D., Alkhamis, M. A., Humphreys, J. M., &amp; Perez, A. M. (2026). Spatial Suitability of Peste des Petits Ruminants in North Africa Using Machine-Learning Ecological Niche Modeling. <i>Pathogens</i>, <i>15</i>(5). <a href=\"https://doi.org/10.3390/pathogens15050466\">https://doi.org/10.3390/pathogens15050466</a></div>\n</div>"
     },
     {
+      "key": "LHRZZ2P5",
+      "version": 206,
+      "item_type": "journalArticle",
+      "title": "Spatial transmission dynamics of African Swine Fever in wild pigs: Sensitivity to epidemiological traits of different viral strains",
+      "creators": [
+        {
+          "creator_type": "author",
+          "first_name": "Madison B.",
+          "last_name": "Berger",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Ryan S.",
+          "last_name": "Miller",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "John M.",
+          "last_name": "Humphreys",
+          "name": null
+        },
+        {
+          "creator_type": "author",
+          "first_name": "Kim M.",
+          "last_name": "Pepin",
+          "name": null
+        }
+      ],
+      "creator_display": "Madison B. Berger, Ryan S. Miller, John M. Humphreys, Kim M. Pepin",
+      "date": "2026-12-23",
+      "year": 2026,
+      "publication_title": "Preventive Veterinary Medicine",
+      "journal_abbreviation": "Preventive Veterinary Medicine",
+      "volume": null,
+      "issue": null,
+      "pages": "107115",
+      "publisher": null,
+      "place": null,
+      "doi": "10.1016/j.prevetmed.2026.107115",
+      "url": "https://www.sciencedirect.com/science/article/pii/S016758772600334X",
+      "abstract": "African Swine Fever virus (ASFv) is a rapidly expanding animal disease with impacts on global economy and food security. Since the first known case of ASFv in Kenya in 1921, the virus has undergone significant evolution resulting in the emergence of 25 distinct genotypes. These genotypes have a wide variety of epidemiological traits (e.g., incubation and infectious periods, mortality rate), leading to uncertainty about how a genotype or variant of a genotype might spread in a population. Understanding the impacts of different epidemiological traits on the spread of ASFv is important for developing effective surveillance systems and control strategies. We applied a spatial epidemiological model of ASFv transmission in wild pigs that was developed and evaluated previously using ecological data from wild pigs in the United States (U.S.). We evaluated the impacts of a realistic set of epidemiological traits including incubation period, infectious period, disease-induced mortality rate, and length of immunity on spatial transmission dynamics under different ecological conditions for the host population (i.e. host density), while fixing other parameters that have been explored previously. We analyze effects of these conditions on outbreak metrics using boosted regression models with response variables: peak incidence, rate of spatial spread, seroprevalence and area invaded after one year, and probability that an outbreak will occur. We found that the infectious period of living individuals is the most important predictor at all wild pig densities for peak incidence and the area affected at one year, followed closely by the incubation period of the virus. We discuss considerations for surveillance and control strategies for different genotypes of ASFv.",
+      "tags": [
+        "/unread"
+      ],
+      "zotero_url": "https://www.zotero.org/groups/geoepi_publications/items/LHRZZ2P5",
+      "formatted_reference": "<div class=\"csl-bib-body\" style=\"line-height: 2; padding-left: 1em; text-indent:-1em;\">\n  <div class=\"csl-entry\">Berger, M. B., Miller, R. S., Humphreys, J. M., &amp; Pepin, K. M. (2026). Spatial transmission dynamics of African Swine Fever in wild pigs: Sensitivity to epidemiological traits of different viral strains. <i>Preventive Veterinary Medicine</i>, 107115. <a href=\"https://doi.org/10.1016/j.prevetmed.2026.107115\">https://doi.org/10.1016/j.prevetmed.2026.107115</a></div>\n</div>"
+    },
+    {
       "key": "PYCNLGE8",
       "version": 9,
       "item_type": "journalArticle",
